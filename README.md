@@ -1,6 +1,6 @@
 # B.A.N.K.A Clothing Store — Rewards Program
 
-A team project for CSCI 370 (Software Design), simulating an e-commerce rewards system for a fictional clothing brand. Built by a 5-person team — **B**enjamin, **A**malia, **N**ick, Jaskiran ("**K**iran"), and **A**ndreea — whose initials literally spell out the store's name, B.A.N.K.A.
+A team project for CSCI 370 (Software Design), simulating an e-commerce rewards system for a fictional clothing brand. Built by a 5-person team, whose first initials spell out the store's name, B.A.N.K.A.
 
 **Purpose:** customers earn reward points on purchases (10 points per dollar), which accumulate toward redeemable rewards and premium status — a loyalty system meant to encourage repeat purchases and engagement (referrals, social media, reviews, special occasions were all considered as point-earning actions in the design, even though the implementation focuses on the core purchase flow).
 
